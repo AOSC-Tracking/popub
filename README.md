@@ -32,13 +32,13 @@ Assume you have a web service at `localhost:80`, you want to publish it as `my.s
 On your home computer, type:
 
 ```
-./popub-local localhost:80 my.server.addr:46687 SomePassphrase
+./popub-5-local localhost:80 my.server.addr:46687 SomePassphrase
 ```
 
 On your server machine, type:
 
 ```
-./popub-relay :46687 :8080 SomePassphrase
+./popub-5-relay :46687 :8080 SomePassphrase
 ```
 
 Running as Systemd services

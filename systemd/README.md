@@ -19,9 +19,9 @@ Alternatively, you may copy the `.service` files to one of the following paths:
 
 ## Configuration
 
-For popub-local, create configuration files under `/etc/popub/local/*.conf`;
+For popub-5-local, create configuration files under `/etc/popub-5/local/*.conf`;
 
-for local, create under `/etc/popub/relay/*.conf`.
+for popub-5-relay, create under `/etc/popub-5/relay/*.conf`.
 
 You may create multiple configurations using different file names.
 
@@ -43,10 +43,10 @@ PASSPHRASE=SomePassphrase
 
 ## Activate the service
 
-Use `sudo systemctl start popub-local@foo.service` to start the local service described at `/etc/popub/local/foo.conf`;
+Use `sudo systemctl start popub-5-local@foo.service` to start the local service described at `/etc/popub-5/local/foo.conf`;
 
-use `sudo systemctl start popub-relay@bar.service` to start the relay service described at `/etc/popub/relay/bar.conf`.
+use `sudo systemctl start popub-5-relay@bar.service` to start the relay service described at `/etc/popub-5/relay/bar.conf`.
 
 Replace "foo" with the file name you have just chosen for your configuration file.
 
-Use `sudo systemctl enable popub-local@foo.service` or `sudo systemctl enable popub-relay@bar.service` to make Popub to automatically start since next boot.
+Use `sudo systemctl enable popub-5-local@foo.service` or `sudo systemctl enable popub-5-relay@bar.service` to make Popub to automatically start since next boot.
